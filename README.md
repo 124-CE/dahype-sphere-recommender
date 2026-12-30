@@ -82,4 +82,3 @@ At a million Spheres, a single dense float32 item matrix would take about 4 TB. 
 
 **Methods** · [Implicit ALS](https://doi.org/10.1109/ICDM.2008.22) · [Bayesian Personalised Ranking](https://arxiv.org/abs/1205.2618) · [EASE](https://arxiv.org/abs/1905.03375) · [MMR](https://doi.org/10.1145/290941.291025)
 
-I used ChatGPT to help implement experiments, check calculations and organise the analysis.
